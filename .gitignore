@@ -1,0 +1,29 @@
+# Python/runtime noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OAS solver binary and extracted runtime are external artifacts.
+Bayes_FIT/OAS/OAS-*.AppImage
+Bayes_FIT/OAS/squashfs-root/
+Bayes_FIT/OAS/local_libs/
+
+# Full OAS model templates and generated run folders are external/large.
+Bayes_FIT/models/*
+!Bayes_FIT/models/README.md
+
+# Experimental curves are external data from the original shared package.
+Bayes_FIT/experiments/*
+!Bayes_FIT/experiments/README.md
+
+# Generated solver/post-processing outputs.
+Bayes_FIT/log_*.npy
+Bayes_FIT/fit.pdf
+Bayes_FIT/plots/
+Bayes_FIT/bench_*.log
+Bayes_FIT/LHS_data/*.out
+Bayes_FIT/LHS_data/LHS_results.txt
